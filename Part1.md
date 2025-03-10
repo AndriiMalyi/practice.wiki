@@ -4,7 +4,6 @@
 This page presents a table showing discount codes assigned to different weeks of the year.
 
 ## Data Table
-
 | Week In Year | Discount Code |
 |-------------|--------------|
 | 1           | 22           |
@@ -12,8 +11,53 @@ This page presents a table showing discount codes assigned to different weeks of
 | 3           | 24           |
 | 4           | 5            |
 | 5           | 1            |
-
-*For a complete dataset, refer to the project repository.*
+| 6           | 21           |
+| 7           | 11           |
+| 8           | 1            |
+| 9           | 12           |
+| 10          | 18           |
+| 11          | 27           |
+| 12          | 7            |
+| 13          | 25           |
+| 14          | 24           |
+| 15          | 20           |
+| 16          | 10           |
+| 17          | 23           |
+| 18          | 14           |
+| 19          | 4            |
+| 20          | 13           |
+| 21          | 31           |
+| 22          | 28           |
+| 23          | 22           |
+| 24          | 16           |
+| 25          | 9            |
+| 26          | 26           |
+| 27          | 23           |
+| 28          | 19           |
+| 29          | 12           |
+| 30          | 9            |
+| 31          | 2            |
+| 32          | 8            |
+| 33          | 7            |
+| 34          | 18           |
+| 35          | 26           |
+| 36          | 3            |
+| 37          | 20           |
+| 38          | 11           |
+| 39          | 24           |
+| 40          | 21           |
+| 41          | 17           |
+| 42          | 16           |
+| 43          | 15           |
+| 44          | 6            |
+| 45          | 30           |
+| 46          | 22           |
+| 47          | 10           |
+| 48          | 31           |
+| 49          | 6            |
+| 50          | 10           |
+| 51          | 29           |
+| 52          | 32           |
 
 ## Usage
 Practice 1 with R
