@@ -4,7 +4,7 @@
 This page presents a table showing discount codes assigned to different weeks of the year.
 
 ## Data Table
-| Week In Year | Discount Code |
+|WeekInYear|DiscountCode|
 |-------------|--------------|
 | 1           | 22           |
 | 2           | 4            |
