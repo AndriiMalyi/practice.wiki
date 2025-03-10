@@ -1,4 +1,4 @@
-# Detail by CountryCodeCodes by Week
+# Detail by CountryCode
 
 ## Overview
 This table lists country codes with the percentage of bicycle riders,
